@@ -1,0 +1,30 @@
+# Default settings of the Life-Cycle Cost Comparator.
+#
+# IMPORTANT: these are STARTING VALUES chosen so that the examples run. They are not
+# recommendations and they are not the official values of any agency. The discount
+# rate in particular is set by the owner agency's own guidance, and that guidance
+# governs. Replace every value here (or override it on the command line) before use.
+#
+# All money is in constant (real) currency units, so the discount rate must be a
+# REAL rate (net of inflation), not a nominal one.
+
+analysis_period_years: 75        # whole years; the same period is used for every option
+
+discount_rate_pct: 4.0           # real discount rate for `compare`, `uncertain` and `cashflow`, percent per year
+
+# Rates used by `sensitivity`, percent per year. 0 gives the undiscounted sum.
+sensitivity_discount_rates_pct: [0.0, 2.0, 4.0, 6.0, 8.0]
+
+# `sensitivity` also re-runs with every service life scaled down and up by this percentage.
+sensitivity_life_change_pct: 20.0
+
+# Residual value at the end of the analysis period:
+#   straight_line - the unused share of the life of the last replacement (or of the
+#                   original construction, if it was never replaced) is credited
+#   none          - no credit
+# This is a choice, not a fact; see docs/METHOD.md section 3.
+residual_value_method: straight_line
+
+# Monte Carlo settings for `uncertain`.
+monte_carlo_samples: 10000
+monte_carlo_seed: 1
