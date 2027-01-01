@@ -1,0 +1,10 @@
+# MADE-UP demonstration data: four options for a bridge deck, cost per square metre of deck
+# in constant currency units. Neither the costs nor the service lives come from a real project.
+# Give the cost of each replacement as an amount (replacement_cost) or as a fraction of the
+# initial cost (replacement_fraction). service_life_low / service_life_high are optional and
+# are used only by the `uncertain` command (10th and 90th percentiles; service_life_years is the median).
+option_id,description,initial_cost,service_life_years,service_life_low,service_life_high,replacement_cost,replacement_fraction,annual_maintenance,periodic_maintenance_cost,periodic_maintenance_interval
+A_plain_cement_50mm,Plain cement and 50 mm cover,400,25,15,40,,1.2,2,30,10
+B_plain_cement_75mm,Plain cement and 75 mm cover,430,35,22,55,,1.2,2,30,10
+C_30pct_slag_50mm,30% slag and 50 mm cover,415,40,25,65,,1.2,2,30,10
+G_slag_and_fly_ash_65mm,Slag with fly ash and 65 mm cover,470,70,40,120,560,,2,30,10
