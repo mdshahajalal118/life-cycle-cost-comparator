@@ -1,0 +1,16 @@
+discount_rate_pct,life_change_pct,cheapest,ranking,npv_G_slag_and_fly_ash_65mm,npv_C_30pct_slag_50mm,npv_B_plain_cement_75mm,npv_A_plain_cement_50mm,same_ranking_as_base
+0.0,-20.0,G_slag_and_fly_ash_65mm,G_slag_and_fly_ash_65mm < C_30pct_slag_50mm < B_plain_cement_75mm < A_plain_cement_50mm,1020.0,1444.1875,1656.1429,2080.0,True
+0.0,0.0,G_slag_and_fly_ash_65mm,G_slag_and_fly_ash_65mm < C_30pct_slag_50mm < B_plain_cement_75mm < A_plain_cement_50mm,870.0,1210.75,1379.7143,1720.0,True
+0.0,20.0,G_slag_and_fly_ash_65mm,G_slag_and_fly_ash_65mm < C_30pct_slag_50mm < B_plain_cement_75mm < A_plain_cement_50mm,779.6429,1055.125,1195.4286,1480.0,True
+2.0,-20.0,G_slag_and_fly_ash_65mm,G_slag_and_fly_ash_65mm < C_30pct_slag_50mm < B_plain_cement_75mm < A_plain_cement_50mm,751.0509,925.5617,1039.142,1239.627,True
+2.0,0.0,G_slag_and_fly_ash_65mm,G_slag_and_fly_ash_65mm < C_30pct_slag_50mm < B_plain_cement_75mm < A_plain_cement_50mm,672.3502,806.5352,896.9623,1051.001,True
+2.0,20.0,G_slag_and_fly_ash_65mm,G_slag_and_fly_ash_65mm < C_30pct_slag_50mm < B_plain_cement_75mm < A_plain_cement_50mm,638.689,738.249,809.67,937.0325,True
+4.0,-20.0,G_slag_and_fly_ash_65mm,G_slag_and_fly_ash_65mm < C_30pct_slag_50mm < B_plain_cement_75mm < A_plain_cement_50mm,618.5634,685.9923,756.5201,864.1568,True
+4.0,0.0,G_slag_and_fly_ash_65mm,G_slag_and_fly_ash_65mm < C_30pct_slag_50mm < B_plain_cement_75mm < A_plain_cement_50mm,584.3327,621.2595,676.3715,753.4155,True
+4.0,20.0,G_slag_and_fly_ash_65mm,G_slag_and_fly_ash_65mm < C_30pct_slag_50mm < B_plain_cement_75mm < A_plain_cement_50mm,573.1593,585.1101,629.3497,686.7712,True
+6.0,-20.0,G_slag_and_fly_ash_65mm,G_slag_and_fly_ash_65mm < C_30pct_slag_50mm < B_plain_cement_75mm < A_plain_cement_50mm,556.9552,570.1963,618.7987,679.5695,True
+6.0,0.0,C_30pct_slag_50mm,C_30pct_slag_50mm < G_slag_and_fly_ash_65mm < B_plain_cement_75mm < A_plain_cement_50mm,543.1053,532.8328,570.4778,608.1013,False
+6.0,20.0,C_30pct_slag_50mm,C_30pct_slag_50mm < G_slag_and_fly_ash_65mm < B_plain_cement_75mm < A_plain_cement_50mm,539.5666,512.8248,543.4531,565.2915,False
+8.0,-20.0,C_30pct_slag_50mm,C_30pct_slag_50mm < G_slag_and_fly_ash_65mm < B_plain_cement_75mm < A_plain_cement_50mm,527.0621,510.717,546.9179,580.1346,False
+8.0,0.0,C_30pct_slag_50mm,C_30pct_slag_50mm < B_plain_cement_75mm < G_slag_and_fly_ash_65mm < A_plain_cement_50mm,521.6326,488.4194,516.5727,531.0126,False
+8.0,20.0,C_30pct_slag_50mm,C_30pct_slag_50mm < B_plain_cement_75mm < A_plain_cement_50mm < G_slag_and_fly_ash_65mm,520.533,477.3963,500.7091,502.3842,False

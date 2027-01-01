@@ -1,0 +1,5 @@
+option_id,npv_mean,npv_p10,npv_median,npv_p90,prob_cheapest
+G_slag_and_fly_ash_65mm,611.2726,566.3962,585.1949,687.0774,0.4656
+C_30pct_slag_50mm,645.9048,540.3443,622.6459,777.2998,0.3359
+B_plain_cement_75mm,704.405,579.111,677.3085,865.6772,0.1281
+A_plain_cement_50mm,794.9958,600.8189,755.0739,1034.7225,0.0704

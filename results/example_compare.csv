@@ -1,0 +1,5 @@
+option_id,description,initial_cost,service_life_years,replacements,npv,euac,rank
+G_slag_and_fly_ash_65mm,Slag with fly ash and 65 mm cover,470.0,70.0,1,584.3327,24.6758,1
+C_30pct_slag_50mm,30% slag and 50 mm cover,415.0,40.0,1,621.2595,26.2352,2
+B_plain_cement_75mm,Plain cement and 75 mm cover,430.0,35.0,2,676.3715,28.5625,3
+A_plain_cement_50mm,Plain cement and 50 mm cover,400.0,25.0,2,753.4155,31.816,4
